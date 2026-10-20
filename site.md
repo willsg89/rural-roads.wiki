@@ -9,37 +9,37 @@
   ],
   "agenda": [
     {
-      "data": "2026-11-21",
-      "horario": "21:30",
+      "data": "2026-12-04",
+      "horario": "",
       "cidade": "Porto Alegre/RS",
-      "local": "Bar Exemplo",
+      "local": "Glória POA",
       "descricao": {
-        "pt": "Show de lançamento do novo álbum",
-        "en": "New album release show"
+        "pt": "Festival Let's Get Rocked!",
+        "en": "Let's Get Rocked Festival!"
       },
-      "link_ingressos": "https://exemplo.com/ingressos",
+      "link_ingressos": "",
       "publicar": true
     },
     {
-      "data": "2026-12-12",
-      "horario": "20:00",
-      "cidade": "Caxias do Sul/RS",
-      "local": "Casa de Shows Exemplo",
+      "data": "2026-11-15",
+      "horario": "",
+      "cidade": "Porto Alegre/RS",
+      "local": "Caos bar",
       "descricao": {
-        "pt": "Com a banda convidada Exemplo",
+        "pt": "Show de lançamento do albúm: Why Would the Sun Shine?",
         "en": ""
       },
       "link_ingressos": "",
       "publicar": true
     },
     {
-      "data": "2027-01-30",
-      "horario": "",
-      "cidade": "Florianópolis/SC",
-      "local": "Festival Exemplo",
+      "data": "2026-10-29",
+      "horario": "18:30",
+      "cidade": "Porto Alegre/RS",
+      "local": "Radar",
       "descricao": {
-        "pt": "Horário a confirmar",
-        "en": "Time TBA"
+        "pt": "Participação ao vivo no programa Radar! Divulgação do novo albúm: Why Would the Sun Shine? ",
+        "en": ""
       },
       "link_ingressos": "",
       "publicar": false
@@ -72,7 +72,7 @@
       },
       "imagem": "",
       "link": "https://exemplo.com/ingressos",
-      "publicar": true
+      "publicar": false
     }
   ]
 }
