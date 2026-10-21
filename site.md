@@ -42,7 +42,7 @@
         "en": ""
       },
       "link_ingressos": "",
-      "publicar": false
+      "publicar": true
     }
   ],
   "noticias": [
