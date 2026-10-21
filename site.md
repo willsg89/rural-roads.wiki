@@ -27,7 +27,7 @@
       "local": "Caos bar",
       "descricao": {
         "pt": "Show de lançamento do albúm: Why Would the Sun Shine?",
-        "en": ""
+        "en": "Release show for the album Why Would the Sun Shine?"
       },
       "link_ingressos": "",
       "publicar": true
@@ -39,7 +39,7 @@
       "local": "Radar",
       "descricao": {
         "pt": "Participação ao vivo no programa Radar! Divulgação do novo albúm: Why Would the Sun Shine? ",
-        "en": ""
+        "en": "Live appearance on the Radar show! Promoting our new album: Why Would the Sun Shine?"
       },
       "link_ingressos": "",
       "publicar": true
