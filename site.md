@@ -57,7 +57,7 @@
         "en": "Our new album is now available on all streaming platforms. Listen and tell us your favorite track."
       },
       "imagem": "",
-      "link": "https://open.spotify.com/album/5PX4aN2FVIuCyi56WE2dv7",
+      "link": "https://open.spotify.com/album/0ueb5VYtZQ02bcYsVqzikm",
       "publicar": true
     },
     {
