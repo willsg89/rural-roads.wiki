@@ -29,7 +29,7 @@
         "pt": "Show de lançamento do albúm: Why Would the Sun Shine?",
         "en": "Release show for the album Why Would the Sun Shine?"
       },
-      "link_ingressos": "",
+      "link_ingressos": "https://www.instagram.com/p/DfaNaDpg-dh/",
       "publicar": true
     },
     {
@@ -61,18 +61,18 @@
       "publicar": true
     },
     {
-      "data": "2026-10-05",
+      "data": "2026-11-04",
       "titulo": {
-        "pt": "Show de lançamento confirmado",
-        "en": "Release show confirmed"
+        "pt": "Resenha do álbum Why Would the Sun Shine?",
+        "en": "Review of the Album Why Would the Sun Shine?"
       },
       "texto": {
-        "pt": "Dia 21/11 tem show de lançamento em Porto Alegre. Ingressos já à venda!",
-        "en": "On Nov 21 we play the album release show in Porto Alegre. Tickets on sale now!"
+        "pt": "Confira a resenha completa do nosso novo álbum Why Would the Sun Shine?.",
+        "en": "Check out the full review of our new album Why Would the Sun Shine?."
       },
       "imagem": "",
-      "link": "https://exemplo.com/ingressos",
-      "publicar": false
+      "link": "https://www.msmetalagencybrasil.com/ptbr/resenha-novo-album-da-rural-roads-e-avaliado-pelo-redator-greg-m-schurtz/",
+      "publicar": true
     }
   ]
 }
